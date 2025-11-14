@@ -1,0 +1,79 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Hardhat
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Coverage
+coverage/
+coverage.json
+*.lcov
+
+# Gas reports
+.gas-snapshot
+gas-report.txt
+
+# Build outputs
+dist/
+build/
+out/
+
+# Deployment artifacts (uncomment if you don't want to commit deployments)
+# deployments/*/solcInputs
+# deployments/*/.chainId
+
+# Transaction outputs
+transactions.csv
+transactions.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Testing
+testnet-addresses.json
+mainnet-addresses.json
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Logs
+logs/
+*.log
+
+# Foundry (if used alongside Hardhat)
+lib/
+broadcast/
+
+# Flattened contracts (if generated)
+flattened/
+flat/
+
+# Gnosis Safe transactions (if exported)
+gnosis-*.json
+safe-*.json
+
+# Private keys (extra safety)
+*.key
+*.pem
+private/
+secrets/
+
